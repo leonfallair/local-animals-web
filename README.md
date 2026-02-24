@@ -1,259 +1,178 @@
-# 🦊 Local Animals - Entdecke Wildtiere in deiner Region
+🦊 Local Animals – Discover Wildlife in Your Region
 
-Eine moderne Webanwendung, die dir zeigt, welche wilden Tiere in deiner Region leben, wo du sie finden kannst und wie du sie schützen kannst.
+A modern web application that shows you which wild animals live in your area, where to find them, and how to protect them.
 
-![Local Animals Screenshot](https://via.placeholder.com/800x400/2E7D32/FFFFFF?text=Local+Animals)
+https://via.placeholder.com/800x400/2E7D32/FFFFFF?text=Local+Animals
+✨ Features
 
-## ✨ Features
+    🌍 Region-based Search: Enter your region and discover local wildlife
 
-- 🌍 **Regionsbasierte Suche**: Gib deine Region ein und entdecke lokale Wildtiere
-- 📍 **Interaktive Karte**: Visualisierung der Tier-Standorte
-- 📸 **Hochwertige Bilder**: Echte Fotos von Tierbeobachtungen
-- 📚 **Detaillierte Informationen**:
-  - Wissenschaftliche Namen
-  - Lebensräume
-  - Beste Beobachtungszeiten
-  - Wo die Tiere zu finden sind
-  - Schutzmaßnahmen
-- ⚠️ **Schutzstatus**: Hervorhebung gefährdeter Arten
-- 🔄 **Automatische Updates**: GitHub Actions für automatisches Deployment
-- 📱 **Responsive Design**: Funktioniert perfekt auf Desktop, Tablet und Mobile
+    📍 Interactive Map: Visualizes animal sighting locations
 
-## 🚀 Live Demo
+    📸 High-quality Images: Real photos from wildlife observations
 
-Die App ist live unter: `https://DEIN-USERNAME.github.io/local-animals-web/`
+    📚 Detailed Information:
 
-(Nach dem Deployment wird die URL automatisch verfügbar)
+        Scientific names
 
-## 🛠️ Technologien
+        Habitats
 
-- **Frontend**: React 18 mit Vite
-- **Styling**: CSS3 mit CSS Variables
-- **APIs**: 
-  - iNaturalist API (Biodiversitätsdaten)
-  - Nominatim API (Geocoding)
-- **Deployment**: GitHub Pages mit GitHub Actions
-- **Build Tool**: Vite
+        Best observation times
 
-## 📦 Installation & Entwicklung
+        Where to find the animals
 
-### Voraussetzungen
+        Protection measures
 
-- Node.js 18+ und npm
+    ⚠️ Conservation Status: Highlights endangered species
 
-### Lokale Installation
+    🔄 Automatic Updates: GitHub Actions for continuous deployment
 
-```bash
-# Repository klonen
-git clone https://github.com/DEIN-USERNAME/local-animals-web.git
+    📱 Responsive Design: Works perfectly on desktop, tablet, and mobile
+
+🚀 Live Demo
+
+The app is live at:
+https://YOUR-USERNAME.github.io/local-animals-web/
+
+(After deployment, the URL becomes available automatically)
+🛠️ Technologies
+
+    Frontend: React 18 with Vite
+
+    Styling: CSS3 with CSS Variables
+
+    APIs:
+
+        iNaturalist API (biodiversity data)
+
+        Nominatim API (geocoding)
+
+    Deployment: GitHub Pages with GitHub Actions
+
+    Build Tool: Vite
+
+📦 Installation & Development
+Requirements
+
+    Node.js 18+ and npm
+
+Local Installation
+bash
+
+# Clone repository
+git clone https://github.com/YOUR-USERNAME/local-animals-web.git
 cd local-animals-web
 
-# Dependencies installieren
+# Install dependencies
 npm install
 
-# Entwicklungsserver starten
+# Start development server
 npm run dev
-```
 
-Die App läuft dann auf `http://localhost:3000`
+The app will run at http://localhost:3000.
+Production Build
+bash
 
-### Build für Produktion
-
-```bash
 npm run build
-```
 
-Die fertigen Dateien befinden sich im `dist/` Ordner.
+The final build is located in the dist/ folder.
+Preview Production Build
+bash
 
-### Preview des Production Builds
-
-```bash
 npm run preview
-```
 
-## 🚢 Deployment auf GitHub Pages
+🚢 Deployment to GitHub Pages
+Automatic Deployment (recommended)
 
-### Automatisches Deployment (empfohlen)
+    Create a GitHub repository
+    bash
 
-1. **Repository auf GitHub erstellen**
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/DEIN-USERNAME/local-animals-web.git
-   git push -u origin main
-   ```
+    git init
+    git add .
+    git commit -m "Initial commit"
+    git branch -M main
+    git remote add origin https://github.com/YOUR-USERNAME/local-animals-web.git
+    git push -u origin main
 
-2. **GitHub Pages aktivieren**
-   - Gehe zu deinem Repository auf GitHub
-   - Settings → Pages
-   - Source: "GitHub Actions" auswählen
-   - Speichern
+    Enable GitHub Pages
 
-3. **Automatisches Deployment**
-   - Bei jedem Push auf `main` wird die App automatisch gebaut und deployed
-   - Der GitHub Actions Workflow (`.github/workflows/deploy.yml`) erledigt alles automatisch
+        Go to your repository on GitHub
 
-4. **Base URL anpassen**
-   - Öffne `vite.config.js`
-   - Ändere `base: '/local-animals-web/'` zu `base: '/DEIN-REPO-NAME/'`
+        Settings → Pages
 
-### Manuelles Deployment
+        Select “GitHub Actions” as the source
 
-```bash
+        Save
+
+    Automatic Deployment
+
+        Every push to main triggers a build and deployment
+
+        The GitHub Actions workflow (.github/workflows/deploy.yml) handles everything
+
+    Adjust Base URL
+
+        Open vite.config.js
+
+        Change base: '/local-animals-web/' to base: '/YOUR-REPO-NAME/'
+
+Manual Deployment
+bash
+
 npm run deploy
-```
 
-Dies baut die App und pushed sie zum `gh-pages` Branch.
+This builds the app and pushes it to the gh-pages branch.
 
-## 📁 Projektstruktur
+Adjust API Radius
 
-```
-local-animals-web/
-├── public/                 # Statische Assets
-├── src/
-│   ├── components/        # React Komponenten
-│   │   ├── Header.jsx
-│   │   ├── RegionSelector.jsx
-│   │   ├── AnimalGrid.jsx
-│   │   ├── AnimalCard.jsx
-│   │   ├── AnimalModal.jsx
-│   │   ├── LoadingSpinner.jsx
-│   │   └── ErrorMessage.jsx
-│   ├── services/          # API Services
-│   │   └── animalService.js
-│   ├── App.jsx            # Hauptkomponente
-│   ├── App.css
-│   ├── main.jsx           # Entry Point
-│   └── index.css          # Globale Styles
-├── .github/
-│   └── workflows/
-│       └── deploy.yml     # GitHub Actions Workflow
-├── index.html
-├── vite.config.js         # Vite Konfiguration
-├── package.json
-└── README.md
-```
+In src/services/animalService.js:
+javascript
 
-## 🔧 Konfiguration
-
-### Base URL ändern
-
-In `vite.config.js`:
-```javascript
-export default defineConfig({
-  base: '/DEIN-REPO-NAME/',  // Ändere dies zu deinem Repository-Namen
-  // ...
-})
-```
-
-### API Radius anpassen
-
-In `src/services/animalService.js`:
-```javascript
 export const fetchAnimalsForRegion = async (latitude, longitude, radius = 50) => {
-  // radius = 50 bedeutet 50km Suchradius
-  // Ändere diesen Wert nach Bedarf
+  // radius = 50 means 50 km search radius
 }
-```
 
-### Tier-Kategorien anpassen
+Adjust Animal Categories
+javascript
 
-In `src/services/animalService.js`:
-```javascript
 iconic_taxa: 'Mammalia,Aves,Reptilia,Amphibia',
-// Verfügbare Kategorien:
-// Mammalia (Säugetiere), Aves (Vögel), Reptilia (Reptilien),
-// Amphibia (Amphibien), Actinopterygii (Fische), Insecta (Insekten)
-```
 
-## 🎨 Styling anpassen
+Available categories:
+Mammalia, Aves, Reptilia, Amphibia, Actinopterygii, Insecta
+🎨 Styling
 
-Farben können in `src/index.css` geändert werden:
+Colors can be changed in src/index.css:
+css
 
-```css
 :root {
-  --primary-green: #2E7D32;    /* Hauptfarbe */
-  --primary-light: #4CAF50;    /* Helle Variante */
-  --primary-dark: #1B5E20;     /* Dunkle Variante */
-  /* ... weitere Farben */
+  --primary-green: #2E7D32;
+  --primary-light: #4CAF50;
+  --primary-dark: #1B5E20;
 }
-```
 
-## 🔌 API Integration
+🔌 API Integration
+1. iNaturalist API
 
-Die App nutzt zwei kostenlose APIs:
+    URL: https://api.inaturalist.org/v1
 
-### 1. iNaturalist API
-- **URL**: https://api.inaturalist.org/v1
-- **Zweck**: Biodiversitätsdaten und Tier-Beobachtungen
-- **Kein API-Key erforderlich**
-- **Rate Limit**: 60 Requests/Minute
+    Purpose: Biodiversity and wildlife observations
 
-### 2. Nominatim API (OpenStreetMap)
-- **URL**: https://nominatim.openstreetmap.org
-- **Zweck**: Geocoding (Region → Koordinaten)
-- **Kein API-Key erforderlich**
-- **Rate Limit**: 1 Request/Sekunde
+    No API key required
 
-## 📱 Browser-Kompatibilität
+    Rate limit: 60 requests/min
 
-- ✅ Chrome/Edge (Latest)
-- ✅ Firefox (Latest)
-- ✅ Safari (Latest)
-- ✅ Mobile Browsers
+2. Nominatim API (OpenStreetMap)
 
-## 🤝 Contributing
+    URL: https://nominatim.openstreetmap.org
 
-Beiträge sind willkommen! Bitte:
+    Purpose: Geocoding (region → coordinates)
 
-1. Fork das Repository
-2. Erstelle einen Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit deine Änderungen (`git commit -m 'Add some AmazingFeature'`)
-4. Push zum Branch (`git push origin feature/AmazingFeature`)
-5. Öffne einen Pull Request
+    No API key required
 
-## 🐛 Bekannte Probleme
+    Rate limit: 1 request/sec
 
-- Bei sehr ländlichen Regionen können weniger Tier-Beobachtungen verfügbar sein
-- Die Nominatim API hat ein Rate Limit von 1 Request/Sekunde
+📄 License
 
-## 💡 Geplante Features
+This project is open source.
 
-- [ ] Favoriten speichern (LocalStorage)
-- [ ] Karten-Ansicht mit Leaflet
-- [ ] Filter nach Tier-Kategorien
-- [ ] Export-Funktion (PDF)
-- [ ] Mehrsprachigkeit (i18n)
-- [ ] Dark Mode
-- [ ] Offline-Support (PWA)
-- [ ] Benachrichtigungen für neue Sichtungen
-
-## 📄 Lizenz
-
-Dieses Projekt ist Open Source.
-
-Die Tierdaten stammen von iNaturalist und unterliegen verschiedenen Creative Commons Lizenzen.
-
-## 🙏 Credits
-
-- **iNaturalist**: Für die fantastische API und Biodiversitäts-Datenbank
-- **OpenStreetMap**: Für die Geocoding-API
-- **React Team**: Für das großartige Framework
-- **Vite Team**: Für das blitzschnelle Build-Tool
-
-## 📞 Support
-
-Bei Fragen oder Problemen:
-1. Öffne ein [Issue](https://github.com/DEIN-USERNAME/local-animals-web/issues)
-2. Schaue in die Entwickler-Konsole für Error-Logs
-3. Überprüfe ob alle Dependencies installiert sind
-
-## 🌟 Star History
-
-Wenn dir dieses Projekt gefällt, gib ihm einen ⭐ auf GitHub!
-
----
-
-**Entwickelt mit 💚 für die Natur und ihre Bewohner**
+Wildlife data is provided by iNaturalist under various Creative Commons licenses.
