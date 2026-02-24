@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E7D32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4CAF50;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#grad)"/>
+  
+  <!-- Fox Icon -->
+  <g transform="translate(100, 100)">
+    <!-- Fox head -->
+    <circle cx="0" cy="0" r="30" fill="#FF6B35"/>
+    <!-- Ears -->
+    <path d="M -20,-20 L -30,-45 L -10,-25 Z" fill="#FF6B35"/>
+    <path d="M 20,-20 L 30,-45 L 10,-25 Z" fill="#FF6B35"/>
+    <!-- Eyes -->
+    <circle cx="-10" cy="-5" r="3" fill="#333"/>
+    <circle cx="10" cy="-5" r="3" fill="#333"/>
+    <!-- Nose -->
+    <circle cx="0" cy="5" r="3" fill="#333"/>
+    <!-- Snout -->
+    <ellipse cx="0" cy="15" rx="15" ry="10" fill="#FFF"/>
+  </g>
+  
+  <!-- Leaf decoration -->
+  <path d="M 150,80 Q 160,70 170,80 Q 160,90 150,80" fill="#8BC34A" opacity="0.8"/>
+  <path d="M 30,120 Q 40,110 50,120 Q 40,130 30,120" fill="#8BC34A" opacity="0.8"/>
+</svg>
