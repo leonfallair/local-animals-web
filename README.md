@@ -43,7 +43,7 @@ https://leonfallair.github.io/local-animals-web/
 
 ```bash
 # Clone the repository
-git clone https://github.com/DEIN-USERNAME/local-animals-web.git
+git clone https://github.com/leonfallair/local-animals-web.git
 cd local-animals-web
 
 # Install dependencies
